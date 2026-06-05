@@ -1,0 +1,6 @@
+[vtzero]
+git-tree-sha1 = "9bef06e07837aa09e0195d9b2647a89cd5acf4ae"
+
+    [[vtzero.download]]
+    sha256 = "ed4e2a3247cd452c92713d9d150bb50a3c45b84d68e5e5f95fad1a3174c68720"
+    url = "https://github.com/JuliaBinaryWrappers/vtzero_jll.jl/releases/download/vtzero-v1.2.0+0/vtzero.v1.2.0.any.tar.gz"
